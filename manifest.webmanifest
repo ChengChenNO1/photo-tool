@@ -1,0 +1,1 @@
+{"name":"Photo Harmony Analyzer","short_name":"PhotoHarmony","description":"摄影构图与和谐度 AI 分析","start_url":"/","display":"standalone","background_color":"#09090b","theme_color":"#09090b","lang":"zh-CN","scope":"/photo-tool/","icons":[{"src":"favicon.svg","sizes":"512x512","type":"image/svg+xml","purpose":"any"}]}
